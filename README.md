@@ -149,6 +149,14 @@ An intelligent hiring and applicant tracking platform with AI-assisted candidate
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karinadeshmukh/karinadeshmukh/output/github-snake-pink-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karinadeshmukh/karinadeshmukh/output/github-snake-pink.svg" />
+  <img alt="Pink animated GitHub contribution snake" src="https://raw.githubusercontent.com/karinadeshmukh/karinadeshmukh/output/github-snake-pink-dark.svg" width="100%" />
+</picture>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karinadeshmukh&bg_color=0D1117&color=F48FB1&line=F48FB1&point=FFE3EE&area=true&area_color=C792EA&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=karinadeshmukh&show_icons=true&theme=omni&hide_border=true&bg_color=0D1117&title_color=F48FB1&icon_color=C792EA&text_color=E6EDF3" alt="GitHub Stats"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karinadeshmukh&layout=compact&theme=omni&hide_border=true&bg_color=0D1117&title_color=F48FB1&text_color=E6EDF3" alt="Top Languages"/>
